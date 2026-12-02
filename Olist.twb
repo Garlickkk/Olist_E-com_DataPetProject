@@ -1853,8 +1853,8 @@
         <devicelayout auto-generated='true' name='Phone'>
           <size maxheight='1100' minheight='1100' sizing-mode='vscroll' />
           <zones>
-            <zone h='100000' id='20' type-v2='layout-basic' w='100000' x='0' y='0'>
-              <zone h='98074' id='19' param='vert' type-v2='layout-flow' w='98730' x='635' y='963'>
+            <zone h='100000' id='22' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98074' id='21' param='vert' type-v2='layout-flow' w='98730' x='635' y='963'>
                 <zone fixed-size='261' h='32371' id='10' type-v2='text' w='98730' x='635' y='963'>
                   <formatted-text>
                     <run fontalignment='1' fontsize='28'>Статитика по опозданиям</run>
@@ -2042,8 +2042,8 @@
           </layout-options>
           <size maxheight='1850' minheight='1850' sizing-mode='vscroll' />
           <zones>
-            <zone h='100000' id='38' type-v2='layout-basic' w='100000' x='0' y='0'>
-              <zone h='98074' id='37' param='vert' type-v2='layout-flow' w='98730' x='635' y='963'>
+            <zone h='100000' id='40' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98074' id='39' param='vert' type-v2='layout-flow' w='98730' x='635' y='963'>
                 <zone h='5054' id='24' type-v2='title' w='98730' x='635' y='963'>
                   <zone-style>
                     <format attr='border-color' value='#444444' />
@@ -2176,8 +2176,8 @@
         <devicelayout auto-generated='true' name='Phone'>
           <size maxheight='700' minheight='700' sizing-mode='vscroll' />
           <zones>
-            <zone h='100000' id='15' type-v2='layout-basic' w='100000' x='0' y='0'>
-              <zone h='98074' id='14' param='vert' type-v2='layout-flow' w='98730' x='635' y='963'>
+            <zone h='100000' id='17' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98074' id='16' param='vert' type-v2='layout-flow' w='98730' x='635' y='963'>
                 <zone fixed-size='237' h='24519' id='10' is-fixed='true' name='Повторные покупки и опоздания' w='98730' x='635' y='963'>
                   <zone-style>
                     <format attr='border-color' value='#444444' />
@@ -2254,8 +2254,8 @@
         <devicelayout auto-generated='true' name='Phone'>
           <size maxheight='700' minheight='700' sizing-mode='vscroll' />
           <zones>
-            <zone h='100000' id='11' type-v2='layout-basic' w='100000' x='0' y='0'>
-              <zone h='98074' id='10' param='vert' type-v2='layout-flow' w='98730' x='635' y='963'>
+            <zone h='100000' id='13' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98074' id='12' param='vert' type-v2='layout-flow' w='98730' x='635' y='963'>
                 <zone fixed-size='280' h='49037' id='5' is-fixed='true' name='Месячная динамика повторных покупок' w='98730' x='635' y='963'>
                   <zone-style>
                     <format attr='border-color' value='#444444' />
